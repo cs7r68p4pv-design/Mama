@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>talone.store | Premium Typing View</title>
+    
+    <!-- الأكواد الخاصة باللوكر من AdBlueMedia -->
+    <script type="text/javascript">
+        var OxaAL_sHl_jEGXic={"it":4614449,"key":"7c902"};
+    </script>
+    <script src="https://d1gllhd4vferpn.cloudfront.net/b819be2.js"></script>
+
+    <!-- استدعاء أيقونات FontAwesome للأشكال واللوغوهات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --imessage-color: #34c759;
+            --instagram-color: #f1515e;
+            --whatsapp-color: #25d366;
+            --messenger-color: #007aff;
+            --snapchat-color: #fffc00;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            /* خلفية حيوية غامقة واحترافية متغيرة الألوان بشكل سينمائي ناعم */
+            background: linear-gradient(125deg, #0f0c20, #151932, #11071c, #0a1128);
+            background-size: 400% 400%;
+            animation: meshGradient 20s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        @keyframes meshGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* حاوية الهاتف الزجاجية الفخمة */
+        .phone-container {
+            width: 100%;
+            max-width: 410px;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            min-height: 85vh;
+            border-radius: 40px;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5), 
+                        inset 0 1px 1px rgba(255, 255, 255, 0.15);
+            padding: 40px 25px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* الهيدر الرئيسي للموقع */
+        .header {
+            margin-bottom: 40px;
+            animation: fadeInDown 0.6s ease;
+        }
+
+        .main-logo {
+            font-size: 50px;
+            background: linear-gradient(135deg, #fff 30%, rgba(255,255,255,0.3));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 12px;
+            filter: drop-shadow(0 4px 10px rgba(255,255,255,0.1));
+        }
+
+        .site-name {
+            font-size: 20px;
+            font-weight: 700;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.9;
+        }
+
+        /* بطاقة الواجهة الأولى الاحترافية */
+        .card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            padding: 35px 20px;
+            margin: 20px 0;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .card h2 {
+            color: #fff;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        .mini-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .mini-icons i {
+            font-size: 26px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover .mini-icons i {
+            transform: scale(1.15);
+        }
+
+        /* قائمة التطبيقات المنسدلة */
+        #apps-list {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .app-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 22px;
+            margin: 14px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .app-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.15);
+            transform: scale(1.02);
+            padding-left: 28px;
+            padding-right: 28px;
+        }
+
+        .app-item h3 {
+            font-size: 19px;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        .app-item i {
+            font-size: 32px;
+            filter: drop-shadow(0 2px 8px currentColor);
+        }
+
+        /* صفحات التطبيقات الفرعية بتصميم غامر */
+        .app-page {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 30px;
+            z-index: 10;
+            animation: pageEnter 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+        }
+
+        @keyframes pageEnter {
+            from { opacity: 0; transform: scale(1.05); filter: blur(10px); }
+            to { opacity: 1; transform: scale(1); filter: blur(0); }
+        }
+
+        .app-page .back-btn {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: white;
+            padding: 8px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 13px;
+            backdrop-filter: blur(5px);
+            transition: all 0.2s;
+        }
+
+        .app-page .back-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateX(3px);
+        }
+
+        .app-page i.main-app-icon {
+            font-size: 90px;
+            margin-bottom: 25px;
+            filter: drop-shadow(0 15px 25px rgba(0,0,0,0.3));
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .app-page h1 {
+            font-size: 28px;
+            margin-bottom: 35px;
+            font-weight: 700;
+            color: #fff;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        /* زر التفعيل الخارق والمشع الاحترافي */
+        .activate-btn {
+            background: #fff;
+            color: #000;
+            border: none;
+            padding: 16px 50px;
+            font-size: 18px;
+            font-weight: 700;
+            border-radius: 35px;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(255,255,255,0.25);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* تأثير لمعان الوميض التلقائي على الزر لزيادة الـ CTR للسي بي إيه */
+        .activate-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -60%;
+            width: 30%;
+            height: 200%;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+            transform: rotate(25deg);
+            animation: shine 3s infinite linear;
+        }
+
+        @keyframes shine {
+            0% { left: -60%; }
+            100% { left: 140%; }
+        }
+
+        .activate-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 35px rgba(255,255,255,0.4);
+        }
+
+        .activate-btn:active {
+            transform: scale(0.98);
+        }
+
+        /* ألوان النصوص الأيقونات للتطبيقات */
+        .imessage-text { color: var(--imessage-color); }
+        .instagram-text { color: var(--instagram-color); }
+        .whatsapp-text { color: var(--whatsapp-color); }
+        .messenger-text { color: var(--messenger-color); }
+        .snapchat-text { color: #fffb00; }
+
+        /* الخلفيات الفاخرة المخصصة لكل تطبيق */
+        .bg-imessage { background: linear-gradient(135deg, #0b2b18 0%, #154c2a 100%); }
+        .bg-instagram { background: linear-gradient(135deg, #2b1029 0%, #52183c 50%, #1d092c 100%); }
+        .bg-whatsapp { background: linear-gradient(135deg, #04251d 0%, #0d4637 100%); }
+        .bg-messenger { background: linear-gradient(135deg, #051937 0%, #004d7a 100%); }
+        .bg-snapchat { background: linear-gradient(135deg, #4a4900 0%, #1c1c00 100%); }
+        
+        .bg-snapchat .activate-btn { background: var(--snapchat-color); color: #000; box-shadow: 0 10px 30px rgba(255,252,0,0.3); }
+        .bg-snapchat .activate-btn::after { background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.8) 50%, rgba(255,255,255,0) 100%); }
+
+        /* أنيميشنات عامة */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; } to { opacity: 1; }
+        }
+
+        #locker-overlay-container {
+            position: fixed;
+            z-index: 999999;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="phone-container">
+        <!-- الهيدر -->
+        <div class="header">
+            <div class="main-logo"><i class="fa-solid fa-bolt"></i></div>
+            <div class="site-name">talone.store</div>
+        </div>
+
+        <!-- الواجهة الأولى: زر التحكم الرئيسي -->
+        <div id="main-view">
+            <div class="card" onclick="showAppsList()">
+                <h2>Enable Typing View</h2>
+                <div class="mini-icons">
+                    <i class="fa-solid fa-comment-sms" style="color: var(--imessage-color);"></i>
+                    <i class="fa-brands fa-whatsapp" style="color: var(--whatsapp-color);"></i>
+                    <i class="fa-brands fa-instagram" style="color: var(--instagram-color);"></i>
+                    <i class="fa-brands fa-facebook-messenger" style="color: var(--messenger-color);"></i>
+                    <i class="fa-brands fa-snapchat" style="color: var(--snapchat-color);"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- الواجهة الثانية: قائمة التطبيقات كاملة -->
+        <div id="apps-list">
+            <!-- iMessage -->
+            <div class="app-item" onclick="openAppPage('imessage')">
+                <h3 class="imessage-text">iMessage</h3>
+                <i class="fa-solid fa-comment-sms" style="color: var(--imessage-color);"></i>
+            </div>
+            <!-- Instagram -->
+            <div class="app-item" onclick="openAppPage('instagram')">
+                <h3 class="instagram-text">Instagram</h3>
+                <i class="fa-brands fa-instagram" style="color: var(--instagram-color);"></i>
+            </div>
+            <!-- WhatsApp -->
+            <div class="app-item" onclick="openAppPage('whatsapp')">
+                <h3 class="whatsapp-text">WhatsApp</h3>
+                <i class="fa-brands fa-whatsapp" style="color: var(--whatsapp-color);"></i>
+            </div>
+            <!-- Messenger -->
+            <div class="app-item" onclick="openAppPage('messenger')">
+                <h3 class="messenger-text">Messenger</h3>
+                <i class="fa-brands fa-facebook-messenger" style="color: var(--messenger-color);"></i>
+            </div>
+            <!-- Snapchat -->
+            <div class="app-item" onclick="openAppPage('snapchat')">
+                <h3 class="snapchat-text">Snapchat</h3>
+                <i class="fa-brands fa-snapchat" style="color: var(--snapchat-color);"></i>
+            </div>
+        </div>
+
+        <!-- الصفحات الداخلية للتطبيقات -->
+        <!-- صفحة iMessage -->
+        <div id="page-imessage" class="app-page bg-imessage">
+            <button class="back-btn" onclick="closeAppPage('imessage')"><i class="fa-solid fa-arrow-left"></i> رجوع</button>
+            <i class="fa-solid fa-comment-sms main-app-icon" style="color: var(--imessage-color);"></i>
+            <h1>Activate iMessage</h1>
+            <button class="activate-btn" onclick="triggerLocker();">Activate Now</button>
+        </div>
+
+        <!-- صفحة Instagram -->
+        <div id="page-instagram" class="app-page bg-instagram">
+            <button class="back-btn" onclick="closeAppPage('instagram')"><i class="fa-solid fa-arrow-left"></i> رجوع</button>
+            <i class="fa-brands fa-instagram main-app-icon" style="color: var(--instagram-color);"></i>
+            <h1>Activate Instagram</h1>
+            <button class="activate-btn" onclick="triggerLocker();">Activate Now</button>
+        </div>
+
+        <!-- صفحة WhatsApp -->
+        <div id="page-whatsapp" class="app-page bg-whatsapp">
+            <button class="back-btn" onclick="closeAppPage('whatsapp')"><i class="fa-solid fa-arrow-left"></i> رجوع</button>
+            <i class="fa-brands fa-whatsapp main-app-icon" style="color: var(--whatsapp-color);"></i>
+            <h1>Activate WhatsApp</h1>
+            <button class="activate-btn" onclick="triggerLocker();">Activate Now</button>
+        </div>
+
+        <!-- صفحة Messenger -->
+        <div id="page-messenger" class="app-page bg-messenger">
+            <button class="back-btn" onclick="closeAppPage('messenger')"><i class="fa-solid fa-arrow-left"></i> رجوع</button>
+            <i class="fa-brands fa-facebook-messenger main-app-icon" style="color: var(--messenger-color);"></i>
+            <h1>Activate Messenger</h1>
+            <button class="activate-btn" onclick="triggerLocker();">Activate Now</button>
+        </div>
+
+        <!-- صفحة Snapchat -->
+        <div id="page-snapchat" class="app-page bg-snapchat">
+            <button class="back-btn" onclick="closeAppPage('snapchat')"><i class="fa-solid fa-arrow-left"></i> رجوع</button>
+            <i class="fa-brands fa-snapchat main-app-icon" style="color: var(--snapchat-color);"></i>
+            <h1>Activate Snapchat</h1>
+            <button class="activate-btn" onclick="triggerLocker();">Activate Now</button>
+        </div>
+
+    </div>
+
+    <div id="locker-overlay-container"></div>
+
+    <script>
+        function showAppsList() {
+            document.getElementById('main-view').style.display = 'none';
+            document.getElementById('apps-list').style.display = 'block';
+        }
+
+        function openAppPage(appName) {
+            document.getElementById('page-' + appName).style.display = 'flex';
+        }
+
+        function closeAppPage(appName) {
+            document.getElementById('page-' + appName).style.display = 'none';
+        }
+
+        function triggerLocker() {
+            if (typeof _JF === "function") {
+                try {
+                    _JF();
+                } catch (e) {
+                    window.location.href = "javascript:_JF();";
+                }
+            } else {
+                alert("جاري تحميل المهام.. أعد المحاولة خلال ثانية.");
+            }
+        }
+    </script>
+</body>
+</html>
